@@ -111,7 +111,7 @@ Article badges: ✓ delivered | ◐ partly delivered | → formal step | ○ ann
 | ID | Promise | Status | Articles |
 |---|---|---|---|
 | CSAL-001 | Duplájára emeljük a családi pótlékot. | :black_square_button: |  |
-| CSAL-002 | Duplájára emeljük a GYES-t és a GYET-et. | :black_square_button: |  |
+| CSAL-002 | Duplájára emeljük a GYES-t és a GYET-et. | :black_square_button: | [26 éves vagy? Van már férjed?](https://hvg.hu/itthon/20261223_itthon-romak-bagazs-civil-szervezet-szegregacio-eselyegyenloseg-bag-dany) |
 | CSAL-003 | Duplájára emeljük az anyasági támogatást. | :black_square_button: |  |
 | CSAL-004 | Az apaszabadság időtartamát 3 hétre emeljük, az állam fizeti. | :black_square_button: |  |
 | CSAL-005 | 25%-os általános béremelés a szociális szektorban. | :black_square_button: |  |
