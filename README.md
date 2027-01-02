@@ -117,7 +117,7 @@ Article badges: ✓ delivered | ◐ partly delivered | → formal step | ○ ann
 | CSAL-005 | 25%-os általános béremelés a szociális szektorban. | :black_square_button: |  |
 | CSAL-006 | 700 ezer nehéz sorsú gyermeknek évi 100 ezer Ft iskolakezdési támogatás. | :black_square_button: |  |
 | CSAL-007 | Válás esetén nem kell visszafizetni a CSOK-ot. | :black_square_button: |  |
-| GYVD-001 | Feltárjuk az elmúlt évtizedek gyermekvédelmi bűncselekményeit. | :black_square_button: |  |
+| GYVD-001 | Feltárjuk az elmúlt évtizedek gyermekvédelmi bűncselekményeit. | :black_square_button: | [Tisza-kormány: hatalmas változások léptek életbe Magyarországon, újabb fejlem...](https://www.portfolio.hu/gazdasag/20270102/tisza-kormany-hatalmas-valtozasok-leptek-eletbe-magyarorszagon-ujabb-fejlemenyek-a-gyerekgyilkossag-ugyeben-886623) |
 | GYVD-002 | 20%-kal növeljük a gyermekvédelmi ágazat működési költségvetését. | :black_square_button: |  |
 | GYVD-003 | 25%-kal azonnal megemeljük a gyermekvédelmi dolgozók bérét. | :black_square_button: |  |
 | GYVD-004 | 2030-ra felújítjuk a gyermekotthonokat. | :black_square_button: |  |
